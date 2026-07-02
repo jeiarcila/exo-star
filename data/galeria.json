@@ -1,0 +1,37 @@
+[
+  {
+    "type": "image",
+    "src": "assets/images/project_kitchen.png",
+    "thumbnail": "assets/images/project_kitchen.png",
+    "title": "Rénovation Cuisine",
+    "alt": "Rénovation d'une cuisine moderne"
+  },
+  {
+    "type": "video",
+    "src": "assets/video/presentation.mp4",
+    "thumbnail": "assets/images/hero_bg.png",
+    "title": "Dépannage Vidéo",
+    "alt": "Aperçu de nos services de dépannage"
+  },
+  {
+    "type": "video",
+    "src": "assets/video/splash.mp4",
+    "thumbnail": "assets/images/logo_ja.png",
+    "title": "Logo J.A Home Service",
+    "alt": "Aperçu de nos services de dépannage"
+  },
+  {
+    "type": "image",
+    "src": "assets/images/project_bathroom.png",
+    "thumbnail": "assets/images/project_bathroom.png",
+    "title": "Salle de Bain",
+    "alt": "Rénovation complète d'une salle de bain"
+  },
+  {
+    "type": "image",
+    "src": "assets/images/project_commercial.png",
+    "thumbnail": "assets/images/project_commercial.png",
+    "title": "Aménagement Commercial",
+    "alt": "Pose de Placo BA13 pour bureaux"
+  }
+]

@@ -1,0 +1,34 @@
+[
+    {
+        "id": 1,
+        "titre": "Rénovation Maison Contemporaine",
+        "categorie": "renovation",
+        "description": "Rénovation complète d'une maison des années 80 : isolation, électricité, plomberie et finitions modernes.",
+        "image": "assets/images/hero_bg.png",
+        "date": "Mars 2026"
+    },
+    {
+        "id": 2,
+        "titre": "Salle de Bain de Luxe",
+        "categorie": "salle-de-bain",
+        "description": "Création d'une salle de bain suite parentale avec douche à l'italienne, baignoire îlot et carrelage effet marbre.",
+        "image": "assets/images/project_bathroom.png",
+        "date": "Mai 2026"
+    },
+    {
+        "id": 3,
+        "titre": "Cuisine Ouverte Design",
+        "categorie": "cuisine",
+        "description": "Aménagement d'une cuisine ouverte sur le salon avec îlot central en quartz et électroménager encastré.",
+        "image": "assets/images/project_kitchen.png",
+        "date": "Janvier 2026"
+    },
+    {
+        "id": 4,
+        "titre": "Aménagement Bureaux Open Space",
+        "categorie": "commercial",
+        "description": "Transformation d'un entrepôt en bureaux modernes avec cloisons vitrées, espace détente et réseaux informatiques.",
+        "image": "assets/images/project_commercial.png",
+        "date": "Juin 2026"
+    }
+]

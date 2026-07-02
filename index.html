@@ -1,0 +1,491 @@
+<!DOCTYPE html>
+<html lang="fr" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Dossier de présentation : J.A Home Services & Alpha et Omega. Votre solution de confiance pour les travaux de bâtiment.">
+    <title>Proposition d'Accompagnement | J.A & Alpha</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- html2pdf.js -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js" defer></script>
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body id="pdf-content">
+    
+    <!-- Corporate Header -->
+    <header class="dossier-header">
+        <div class="container header-container">
+            <div class="logo dual-logo">
+                <img src="assets/images/logo_ja.png" alt="J.A Home Services" class="logo-img" onerror="this.src='https://placehold.co/100x40/162a45/FFF?text=J.A+Logo'">
+                <span class="logo-separator">&</span>
+                <img src="assets/images/logo_alpha.png" alt="Alpha et Omega" class="logo-img" onerror="this.src='https://placehold.co/100x40/162a45/FFF?text=Alpha'">
+            </div>
+            
+            <nav class="header-nav">
+                <ul class="nav-links">
+                    <li><a href="#">Accueil</a></li>
+                    <li><a href="#solutions">Services</a></li>
+                    <li><a href="#propos">À propos</a></li>
+                    <li><a href="#realisations">Réalisations</a></li>
+                    <li><a href="#avis">Avis</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+
+            <div class="header-actions">
+
+                <a href="tel:0617104981" class="btn btn-accent header-call-btn">
+                    <i class="fa-solid fa-phone"></i> 06 17 10 49 81
+                </a>
+            </div>
+        </div>
+    <!-- Hero / Cover Page (VIP Style) -->
+    <section class="hero" style="background-image: linear-gradient(rgba(10, 10, 10, 0.7), rgba(10, 10, 10, 0.8)), url('assets/images/vip_hero_bg.png'); min-height: 100vh; background-size: cover; background-position: center; display: flex; align-items: center;">
+        <div class="container hero-container" style="display: flex; justify-content: flex-start; width: 100%;">
+            <div class="hero-content slide-up" style="max-width: 650px; text-align: left; padding: 3rem; background: rgba(17, 17, 17, 0.4); border-left: 4px solid var(--accent-color); backdrop-filter: blur(10px); border-radius: 0 15px 15px 0;">
+                <div class="badges-row" style="margin-bottom: 1.5rem; justify-content: flex-start;">
+                    <span class="badge" style="background: rgba(249, 160, 27, 0.15); color: var(--accent-color); border: 1px solid var(--gold-subtle);"><i class="fa-solid fa-star"></i> EXCELLENCE & PRÉCISION</span>
+                    <span class="badge" style="background: rgba(255, 255, 255, 0.1); color: white; border: 1px solid rgba(255,255,255,0.2);"><i class="fa-brands fa-google"></i> Noté 4,6/5</span>
+                </div>
+                
+                <h1 style="font-weight: 800; letter-spacing: -1px; line-height: 1.1; font-size: 3.5rem; margin-bottom: 1rem; color: white;">L'Artisanat VIP<br><span class="text-accent">Plomberie &<br>Électricité</span><br>à Paris</h1>
+                <p class="hero-subtitle" style="font-weight: 500; font-size: 1.15rem; color: #f0f0f0; margin-bottom: 0.5rem;">Interventions haut de gamme &middot; Rénovation sur mesure &middot; </p>
+                <p class="hero-location" style="color: #a1a1aa; font-size: 0.95rem; margin-bottom: 2rem;"><i class="fa-solid fa-location-dot" style="color: var(--gold-subtle);"></i> Paris & Île-de-France — Disponible pour vos projets d'exception</p>
+                
+                <div class="hero-actions" style="justify-content: flex-start;">
+                    <a href="#solutions" class="btn btn-primary btn-large glow-effect"><i class="fa-solid fa-screwdriver-wrench"></i> Nos Services VIP</a>
+                    <a href="tel:+33617104981" class="btn btn-outline-light"><i class="fa-solid fa-phone"></i> Urgence 06 17 10 49 81</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- À PROPOS Section -->
+    <section id="propos" class="section">
+        <div class="container propos-container">
+            <div class="propos-images slide-up">
+                <div class="img-wrapper-large">
+                    <img src="assets/images/IMG-20241219-WA0015.jpg" alt="Plombier">
+                    <div class="badge-overlay badge-google-square">
+                        <span class="score">4,6</span>
+                        <i class="fa-solid fa-star"></i>
+                        <span class="label">Google</span>
+                    </div>
+                </div>
+                <div class="img-wrapper-small">
+                    <img src="assets/images/IMG_6505.PNG" alt="Électricien">
+                    <div class="badge-overlay badge-certified" style="padding: 10px; max-width: 190px;">
+                        <i class="fa-solid fa-award text-accent" style="font-size: 1.2rem;"></i>
+                        <div style="line-height: 1.2;">
+                            <strong style="color: var(--text-main); font-size: 0.85rem;">Expert Certifié</strong><br>
+                            <span style="color: var(--text-muted); font-size: 0.7rem;">Accompagnement de A à Z.</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="propos-content fade-in">
+                <span class="badge" style="background: rgba(22, 42, 69, 0.1); color: var(--primary-color);">À PROPOS</span>
+                <h2 style="font-size: 2.8rem; margin-top: 1rem;">Vos Artisans <br><span style="color: var(--primary-light);">Plombiers & Électriciens</span><br> à Paris</h2>
+                <p style="color: var(--text-muted); font-size: 1rem; margin-bottom: 1.5rem;">Artisans polyvalents basés au cœur de Paris (75010), nous intervenons rapidement pour tous vos problèmes de plomberie et d'électricité. Réactivité, sérieux et travail soigné sont nos priorités.</p>
+                <p style="color: var(--text-muted); font-size: 1rem; margin-bottom: 2.5rem;">Disponibles jusqu'à 22h, 7 jours sur 7, nous intervenons dans tout Paris et la petite couronne pour des travaux de dépannage, d'installation ou de mise aux normes. Entreprise ouverte et inclusive, nous accueillons tous nos clients avec bienveillance.</p>
+                
+                <div class="propos-features">
+                    <div class="feature-item">
+                        <div class="feature-icon-wrapper"><i class="fa-solid fa-bolt text-accent"></i></div>
+                        <div>
+                            <strong style="display: block; font-size: 0.9rem;">Réactivité</strong>
+                            <span style="color: var(--text-muted); font-size: 0.8rem;">Disponible jusqu'à 22h</span>
+                        </div>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-icon-wrapper"><i class="fa-solid fa-wrench text-accent"></i></div>
+                        <div>
+                            <strong style="display: block; font-size: 0.9rem;">Double expertise</strong>
+                            <span style="color: var(--text-muted); font-size: 0.8rem;">Plomberie + Électricité</span>
+                        </div>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-icon-wrapper"><i class="fa-solid fa-file-invoice text-accent"></i></div>
+                        <div>
+                            <strong style="display: block; font-size: 0.9rem;">Devis gratuit</strong>
+                            <span style="color: var(--text-muted); font-size: 0.8rem;">Transparent, sans surprise</span>
+                        </div>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-icon-wrapper"><i class="fa-solid fa-rainbow text-accent"></i></div>
+                        <div>
+                            <strong style="display: block; font-size: 0.9rem;">Friendly</strong>
+                            <span style="color: var(--text-muted); font-size: 0.8rem;">Environnement inclusif</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <a href="#contact" class="btn btn-primary mt-4">Demander un devis gratuit</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Nos Expertises (Services) -->
+    <section id="solutions" class="section bg-light">
+        <div class="container">
+            <div class="section-header fade-in" style="text-align: center;">
+                <span class="badge badge-expertise">NOS EXPERTISES</span>
+                <h2 class="text-primary-adaptive" style="font-size: 2.5rem; margin-top: 1rem;">Plomberie <span style="color: var(--text-muted);">•</span> <span class="text-primary-adaptive">Électricien</span> <span style="color: var(--text-muted);">&</span> <span class="text-primary-adaptive">Rénovation</span></h2>
+                <p style="color: var(--text-muted);">Une équipe d'artisans qualifiés pour tous vos travaux à Paris — dépannage urgence, installation et rénovation complète.</p>
+                
+                <div class="expertise-tabs mt-4">
+                    <button class="tab-btn active"><i class="fa-solid fa-droplet text-primary-adaptive"></i> Plomberie</button>
+                    <button class="tab-btn"><i class="fa-solid fa-bolt text-accent"></i> Électricien</button>
+                    <button class="tab-btn"><i class="fa-solid fa-hammer" style="color: #10b981;"></i> Rénovation</button>
+                </div>
+            </div>
+            
+            <div class="category-header">
+                <h3><i class="fa-solid fa-droplet text-primary-adaptive" style="margin-right: 10px;"></i> PLOMBERIE</h3>
+                <div class="category-line"></div>
+            </div>
+
+            <div class="solutions-grid">
+                <!-- Service 1 -->
+                <div class="corporate-card slide-up plomberie-card">
+                    <div class="card-icon" style="background: rgba(22, 42, 69, 0.05); color: var(--primary-color);"><i class="fa-solid fa-droplet-slash"></i></div>
+                    <h3>Dépannage Urgence</h3>
+                    <p class="text-muted" style="margin-bottom: 1rem; font-size: 0.85rem;">Fuite d'eau, robinet cassé, canalisation éclatée — intervention rapide sur Paris 7j/7 jusqu'à 22h.</p>
+                    <ul class="service-list">
+                        <li><i class="fa-solid fa-check text-primary-adaptive"></i> Fuite sous évier</li>
+                        <li><i class="fa-solid fa-check text-primary-adaptive"></i> Rupture de canalisation</li>
+                        <li><i class="fa-solid fa-check text-primary-adaptive"></i> Robinetterie cassée</li>
+                        <li><i class="fa-solid fa-check text-primary-adaptive"></i> Joint défectueux</li>
+                    </ul>
+                </div>
+                
+                <!-- Service 2 -->
+                <div class="corporate-card slide-up plomberie-card" style="animation-delay: 0.2s; border: 2px solid var(--primary-color);">
+                    <div class="card-badge" style="background: var(--accent-color);">Populaire</div>
+                    <div class="card-icon" style="background: rgba(22, 42, 69, 0.05); color: var(--primary-color);"><i class="fa-solid fa-bath"></i></div>
+                    <h3>Sanitaires & Rénovation</h3>
+                    <p class="text-muted" style="margin-bottom: 1rem; font-size: 0.85rem;">Installation et remplacement de tous vos équipements sanitaires, douche italienne, WC, baignoire.</p>
+                    <ul class="service-list">
+                        <li><i class="fa-solid fa-check text-primary-adaptive"></i> Pose WC / Douche / Baignoire</li>
+                        <li><i class="fa-solid fa-check text-primary-adaptive"></i> Chasse d'eau bloquée</li>
+                        <li><i class="fa-solid fa-check text-primary-adaptive"></i> Remplacement mitigeur</li>
+                        <li><i class="fa-solid fa-check text-primary-adaptive"></i> Rénovation salle de bain</li>
+                    </ul>
+                </div>
+
+                <!-- Service 3 -->
+                <div class="corporate-card slide-up plomberie-card" style="animation-delay: 0.4s;">
+                    <div class="card-icon" style="background: rgba(22, 42, 69, 0.05); color: var(--primary-color);"><i class="fa-solid fa-fire-flame-simple"></i></div>
+                    <h3>Chauffe-eau & Canalisations</h3>
+                    <p class="text-muted" style="margin-bottom: 1rem; font-size: 0.85rem;">Installation, dépannage chauffe-eau, débouchage et remplacement de tuyauterie ancienne.</p>
+                    <ul class="service-list">
+                        <li><i class="fa-solid fa-check text-primary-adaptive"></i> Chauffe-eau électrique</li>
+                        <li><i class="fa-solid fa-check text-primary-adaptive"></i> Débouchage haute pression</li>
+                        <li><i class="fa-solid fa-check text-primary-adaptive"></i> Remplacement tuyauterie</li>
+                        <li><i class="fa-solid fa-check text-primary-adaptive"></i> Détection de fuite</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <!-- Category Header ÉLECTRICITÉ -->
+            <div class="category-header mt-4" style="margin-top: 4rem;">
+                <h3><i class="fa-solid fa-bolt text-accent" style="margin-right: 10px;"></i> ÉLECTRICITÉ</h3>
+                <div class="category-line" style="background: rgba(255, 122, 0, 0.2);"></div>
+            </div>
+
+            <div class="solutions-grid">
+                <!-- Elec 1 -->
+                <div class="corporate-card slide-up elec-card">
+                    <div class="card-icon" style="background: rgba(255, 122, 0, 0.1); color: var(--accent-color);"><i class="fa-solid fa-plug"></i></div>
+                    <h3>Dépannage Électrique</h3>
+                    <p class="text-muted" style="margin-bottom: 1rem; font-size: 0.85rem;">Panne de courant, disjoncteur qui saute, court-circuit — diagnostic et réparation rapides.</p>
+                    <ul class="service-list">
+                        <li><i class="fa-solid fa-check text-primary-adaptive"></i> Panne générale</li>
+                        <li><i class="fa-solid fa-check text-primary-adaptive"></i> Disjoncteur défaillant</li>
+                        <li><i class="fa-solid fa-check text-primary-adaptive"></i> Court-circuit</li>
+                        <li><i class="fa-solid fa-check text-primary-adaptive"></i> Prise / interrupteur HS</li>
+                    </ul>
+                </div>
+                
+                <!-- Elec 2 -->
+                <div class="corporate-card slide-up elec-card" style="animation-delay: 0.2s; border: 2px solid var(--accent-color);">
+                    <div class="card-badge" style="background: var(--accent-color);">Certifié</div>
+                    <div class="card-icon" style="background: rgba(255, 122, 0, 0.1); color: var(--accent-color);"><i class="fa-solid fa-solar-panel"></i></div>
+                    <h3>Tableau Électrique</h3>
+                    <p class="text-muted" style="margin-bottom: 1rem; font-size: 0.85rem;">Mise aux normes, remplacement et extension de tableau électrique, installation de disjoncteurs différentiels.</p>
+                    <ul class="service-list">
+                        <li><i class="fa-solid fa-check text-primary-adaptive"></i> Remplacement tableau</li>
+                        <li><i class="fa-solid fa-check text-primary-adaptive"></i> Mise aux normes NFC 15-100</li>
+                        <li><i class="fa-solid fa-check text-primary-adaptive"></i> Ajout de circuits</li>
+                        <li><i class="fa-solid fa-check text-primary-adaptive"></i> Disjoncteurs diff.</li>
+                    </ul>
+                </div>
+
+                <!-- Elec 3 -->
+                <div class="corporate-card slide-up elec-card" style="animation-delay: 0.4s;">
+                    <div class="card-icon" style="background: rgba(255, 122, 0, 0.1); color: var(--accent-color);"><i class="fa-solid fa-lightbulb"></i></div>
+                    <h3>Installation & Éclairage</h3>
+                    <p class="text-muted" style="margin-bottom: 1rem; font-size: 0.85rem;">Pose de prises, interrupteurs, éclairage LED, domotique et installations électriques complètes.</p>
+                    <ul class="service-list">
+                        <li><i class="fa-solid fa-check text-primary-adaptive"></i> Prises & interrupteurs</li>
+                        <li><i class="fa-solid fa-check text-primary-adaptive"></i> Éclairage LED</li>
+                        <li><i class="fa-solid fa-check text-primary-adaptive"></i> Spots encastrés</li>
+                        <li><i class="fa-solid fa-check text-primary-adaptive"></i> Installation neuve</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Category Header RÉNOVATION -->
+            <div class="category-header mt-4" style="margin-top: 4rem;">
+                <h3><i class="fa-solid fa-hammer" style="color: #10b981; margin-right: 10px;"></i> RÉNOVATION</h3>
+                <div class="category-line" style="background: rgba(16, 185, 129, 0.2);"></div>
+            </div>
+
+            <div class="solutions-grid" style="margin-bottom: 4rem;">
+                <!-- Reno 1 -->
+                <div class="corporate-card slide-up reno-card" style="border: 2px solid #10b981;">
+                    <div class="card-badge" style="background: var(--accent-color);">Top</div>
+                    <div class="card-icon" style="background: rgba(16, 185, 129, 0.1); color: #10b981;"><i class="fa-solid fa-bath"></i></div>
+                    <h3>Rénovation Salle de Bain</h3>
+                    <p class="text-muted" style="margin-bottom: 1rem; font-size: 0.85rem;">Transformation complète de votre salle de bain à Paris — douche italienne, baignoire, carrelage, plomberie et électricité.</p>
+                    <ul class="service-list">
+                        <li><i class="fa-solid fa-check text-primary-adaptive"></i> Douche à l'italienne</li>
+                        <li><i class="fa-solid fa-check text-primary-adaptive"></i> Baignoire balnéo</li>
+                        <li><i class="fa-solid fa-check text-primary-adaptive"></i> Carrelage & faïence</li>
+                        <li><i class="fa-solid fa-check text-primary-adaptive"></i> Meuble vasque</li>
+                    </ul>
+                </div>
+                
+                <!-- Reno 2 -->
+                <div class="corporate-card slide-up reno-card" style="animation-delay: 0.2s;">
+                    <div class="card-icon" style="background: rgba(16, 185, 129, 0.1); color: #10b981;"><i class="fa-solid fa-kitchen-set"></i></div>
+                    <h3>Rénovation Cuisine</h3>
+                    <p class="text-muted" style="margin-bottom: 1rem; font-size: 0.85rem;">Remise à neuf complète de votre cuisine — plomberie, électricité, revêtements et pose d'équipements.</p>
+                    <ul class="service-list">
+                        <li><i class="fa-solid fa-check text-primary-adaptive"></i> Plomberie cuisine</li>
+                        <li><i class="fa-solid fa-check text-primary-adaptive"></i> Électricité & hotte</li>
+                        <li><i class="fa-solid fa-check text-primary-adaptive"></i> Plan de travail</li>
+                        <li><i class="fa-solid fa-check text-primary-adaptive"></i> Pose d'évier</li>
+                    </ul>
+                </div>
+
+                <!-- Reno 3 -->
+                <div class="corporate-card slide-up reno-card" style="animation-delay: 0.4s;">
+                    <div class="card-icon" style="background: rgba(16, 185, 129, 0.1); color: #10b981;"><i class="fa-solid fa-house-chimney-window"></i></div>
+                    <h3>Rénovation Complète</h3>
+                    <p class="text-muted" style="margin-bottom: 1rem; font-size: 0.85rem;">Prise en charge globale de vos travaux — peinture, cloisons, sols, plomberie et électricité en un seul chantier.</p>
+                    <ul class="service-list">
+                        <li><i class="fa-solid fa-check text-primary-adaptive"></i> Peinture & enduits</li>
+                        <li><i class="fa-solid fa-check text-primary-adaptive"></i> Pose de parquet / carrelage</li>
+                        <li><i class="fa-solid fa-check text-primary-adaptive"></i> Cloisons sèches</li>
+                        <li><i class="fa-solid fa-check text-primary-adaptive"></i> Mise aux normes complète</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Comment ça marche (Corporate Methodology) -->
+    <section id="methodology" class="section bg-dark">
+        <div class="container">
+            <div class="section-header fade-in">
+                <span class="badge" style="background: transparent; color: var(--accent-color); border: 1px solid var(--accent-color); font-size: 0.8rem;">COMMENT ÇA MARCHE</span>
+                <h2 style="color: white; font-size: 2.5rem; margin-top: 1rem;">Votre intervention en 4 étapes simples</h2>
+            </div>
+            
+            <div class="steps-container fade-in">
+                <!-- Step 1 -->
+                <div class="step-card">
+                    <div class="step-number">01</div>
+                    <div class="step-arrow"><i class="fa-solid fa-chevron-right"></i></div>
+                    <h3 class="step-title">Vous appelez</h3>
+                    <p class="step-desc">Un appel suffit. Disponible 7j/7 jusqu'à 22h pour décrire votre problème.</p>
+                </div>
+                
+                <!-- Step 2 -->
+                <div class="step-card">
+                    <div class="step-number">02</div>
+                    <div class="step-arrow"><i class="fa-solid fa-chevron-right"></i></div>
+                    <h3 class="step-title">Devis gratuit</h3>
+                    <p class="step-desc">Devis clair et transparent, sans frais cachés, pour plomberie ou électricité.</p>
+                </div>
+                
+                <!-- Step 3 -->
+                <div class="step-card">
+                    <div class="step-number">03</div>
+                    <div class="step-arrow"><i class="fa-solid fa-chevron-right"></i></div>
+                    <h3 class="step-title">Intervention</h3>
+                    <p class="step-desc">Nous intervenons rapidement avec le matériel adapté pour un travail impeccable.</p>
+                </div>
+                
+                <!-- Step 4 -->
+                <div class="step-card">
+                    <div class="step-number">04</div>
+                    <div class="step-arrow"><i class="fa-solid fa-chevron-right"></i></div>
+                    <h3 class="step-title">Satisfaction</h3>
+                    <p class="step-desc">Nous ne partons pas avant que tout soit parfait et que vous soyez satisfait.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Nos Réalisations (Gallery) -->
+    <section id="realisations" class="section">
+        <div class="container">
+            <div class="section-header fade-in">
+                <h2>Nos Réalisations</h2>
+                <div class="divider"></div>
+                <p>Découvrez la qualité de nos interventions en images et vidéos</p>
+            </div>
+            
+            <div id="gallery-container" class="gallery-grid">
+                <!-- Les éléments de la galerie seront injectés ici par JavaScript via data/galeria.json -->
+                <p class="text-center" style="grid-column: 1/-1;">Chargement des réalisations...</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- La Force du Groupement -->
+    <section id="alliance" class="section bg-dark text-white">
+        <div class="container">
+            <div class="split-layout align-center">
+                <div class="split-text fade-in">
+                    <h2>La force de notre alliance</h2>
+                    <div class="divider left divider-light"></div>
+                    <p>Pourquoi faire appel au groupement <strong>J.A & Alpha</strong> ?</p>
+                    <ul class="benefits-list">
+                        <li><i class="fa-solid fa-handshake"></i> <strong>Un interlocuteur unique :</strong> Simplifiez vos échanges.</li>
+                        <li><i class="fa-solid fa-users"></i> <strong>Double capacité d'intervention :</strong> En unissant nos équipes, nous intervenons plus vite.</li>
+                        <li><i class="fa-solid fa-gem"></i> <strong>Expertise multi-domaines :</strong> Plomberie, électricité, aménagement, peinture...</li>
+                        <li><i class="fa-solid fa-clock"></i> <strong>Respect strict des délais :</strong> Une gestion de chantier millimétrée.</li>
+                    </ul>
+                </div>
+                <div class="split-image fade-in">
+                    <img src="assets/images/project_bathroom.png" alt="Notre expertise" class="rounded-image shadow" onerror="this.src='https://placehold.co/800x600/333/FFF?text=Expertise'">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Avis Clients (Reviews) -->
+    <section id="avis" class="section">
+        <div class="container">
+            <div class="section-header fade-in text-center">
+                <span class="badge" style="background: rgba(22, 42, 69, 0.1); color: var(--primary-color);">TÉMOIGNAGES</span>
+                <h2 style="font-size: 2.5rem; margin-top: 1rem;">Ce que nos clients disent de nous</h2>
+                <div class="divider"></div>
+                <div class="google-rating mt-3">
+                    <span class="score" style="font-size: 2rem; font-weight: bold; color: var(--text-main);">4,6</span>
+                    <i class="fa-solid fa-star text-accent"></i>
+                    <i class="fa-solid fa-star text-accent"></i>
+                    <i class="fa-solid fa-star text-accent"></i>
+                    <i class="fa-solid fa-star text-accent"></i>
+                    <i class="fa-solid fa-star-half-stroke text-accent"></i>
+                </div>
+            </div>
+            
+            <div class="reviews-carousel-wrapper fade-in mt-5">
+                <button class="carousel-btn prev-btn" id="prev-review" aria-label="Précédent"><i class="fa-solid fa-chevron-left"></i></button>
+                <div class="reviews-viewport">
+                    <div id="reviews-container" class="reviews-track">
+                        <p class="text-center" style="flex: 1 0 100%;">Chargement des avis...</p>
+                    </div>
+                </div>
+                <button class="carousel-btn next-btn" id="next-review" aria-label="Suivant"><i class="fa-solid fa-chevron-right"></i></button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action / Contact -->
+    <section id="contact" class="section bg-light">
+        <div class="container">
+            <div class="section-header fade-in">
+                <h2>Prêt à avancer ensemble ?</h2>
+                <div class="divider"></div>
+                <p>Discutons de vos besoins actuels ou futurs. Nous sommes à votre entière disposition.</p>
+            </div>
+            
+            <div class="contact-dossier-grid fade-in">
+                <!-- J.A Contact -->
+                <div class="contact-dossier-card glass-card">
+                    <img src="assets/images/logo_ja.png" alt="J.A Home Services" class="card-logo" onerror="this.src='https://placehold.co/100x50/333/FFF?text=J.A'">
+                    <h4>J.A Home Services</h4>
+                    <a href="tel:+33617104981" class="contact-link"><i class="fa-solid fa-phone"></i> 06 17 10 49 81</a>
+                    <a href="mailto:contact@jahomeservices.fr" class="contact-link"><i class="fa-solid fa-envelope"></i> contact@jahomeservices.fr</a>
+                </div>
+                
+                <!-- Alpha Contact -->
+                <div class="contact-dossier-card glass-card">
+                    <img src="assets/images/logo_alpha.png" alt="Alpha et Omega" class="card-logo" onerror="this.src='https://placehold.co/100x50/333/FFF?text=Alpha'">
+                    <h4>Alpha et Omega</h4>
+                    <a href="tel:+33662322582" class="contact-link"><i class="fa-solid fa-phone"></i> 06 62 32 25 82</a>
+                    <a href="mailto:contact@alphaetomega.fr" class="contact-link"><i class="fa-solid fa-envelope"></i> contact@alphaetomega.fr</a>
+                </div>
+            </div>
+            
+            <!-- B2B Acceptance CTA -->
+            <div class="acceptance-cta text-center fade-in mt-4">
+                <a href="#" id="btn-accept-proposal" class="btn btn-primary btn-large glow-effect">
+                    <i class="fa-solid fa-signature"></i> Accepter la proposition et démarrer
+                </a>
+                <p class="mt-2 text-muted" style="font-size: 0.9rem;">Ce bouton ouvrira WhatsApp pour finaliser les détails.</p>
+            </div>
+
+            <div class="text-center mt-4">
+                <button id="generate-pdf" class="btn btn-outline-dark"><i class="fa-solid fa-file-pdf"></i> Télécharger cette présentation (PDF)</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer-dossier">
+        <div class="container">
+            <p>&copy; 2026 J.A Home Services & Alpha et Omega. Tous droits réservés.</p>
+        </div>
+    </footer>
+
+    <!-- Floating Buttons -->
+    <div class="floating-contact">
+        <a href="mailto:btm.architecte@gmail.com" class="floating-btn email-btn" aria-label="Envoyer un email">
+            <i class="fa-solid fa-envelope"></i>
+        </a>
+        <a href="https://wa.me/33617104981" target="_blank" class="floating-btn whatsapp-btn" aria-label="Contacter sur WhatsApp">
+            <i class="fa-brands fa-whatsapp"></i>
+        </a>
+    </div>
+
+    <button id="music-toggle" class="music-toggle-btn glass-btn" aria-label="Musique">
+        <i class="fa-solid fa-music"></i>
+    </button>
+    <button id="back-to-top" class="back-to-top glass-btn" aria-label="Retour en haut">
+        <i class="fa-solid fa-arrow-up"></i>
+    </button>
+
+    <!-- Audio Player -->
+    <audio id="bg-music" loop>
+        <source src="assets/audio/rock.mp3" type="audio/mpeg">
+    </audio>
+
+    <!-- Lightbox Modal -->
+    <div id="lightbox" class="lightbox">
+        <button id="lightbox-close" class="lightbox-close" aria-label="Fermer"><i class="fa-solid fa-xmark"></i></button>
+        <div class="lightbox-content">
+            <!-- Content injected via JS -->
+        </div>
+    </div>
+
+    <!-- JavaScript -->
+    <script src="script.js?v=3"></script>
+</body>
+</html>
